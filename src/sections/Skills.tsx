@@ -29,7 +29,7 @@ const skills: Skill[] = [
   { name: 'React Native', icon: Smartphone, proficiency: 70, label: 'Intermediate' },
   { name: 'Laravel', icon: Server, proficiency: 75, label: 'Intermediate' },
   { name: 'MySQL', icon: Database, proficiency: 70, label: 'Intermediate' },
-  { name: 'Git & GitHub', icon: GitBranch, proficiency: 80, label: 'Advanced' },
+  { name: 'Git & GitHub', icon: GitBranch, proficiency: 80, label: 'beginner' },
   { name: 'Figma', icon: PenTool, proficiency: 75, label: 'Intermediate' },
   { name: 'Photoshop', icon: Image, proficiency: 70, label: 'Intermediate' },
 ];
