@@ -10,7 +10,7 @@ const experiences = [
     title: 'Graphic Design Intern',
     company: 'Auxfin Nepal Ltd.',
     description:
-      'Designed banners, icons, and digital promotional materials. Collaborated with team members on branding and UI-related design tasks, gaining hands-on experience in visual communication and user-focused design.',
+      'Designed banners and icons. Collaborated with team members on branding and UI-related design tasks, gaining hands-on experience in visual communication and user-focused design.',
     active: false,
   },
   {
